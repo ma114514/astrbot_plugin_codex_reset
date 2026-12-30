@@ -1,0 +1,8 @@
+name: astrbot_plugin_codex_reset
+display_name: Codex 与 Gemini 额度重置推送
+desc: 分产品订阅 Codex 和 Antigravity Gemini 的额度重置预告、确认与更正
+help: /额度重置，管理员可用 /额度订阅 [Codex|Gemini|全部] [仅确认|预告和确认]、/额度退订 [产品]、/额度状态
+version: v0.4.0
+author: ma114514
+repo: "https://github.com/ma114514/astrbot_plugin_codex_reset"
+astrbot_version: ">=4.28.2,<5"

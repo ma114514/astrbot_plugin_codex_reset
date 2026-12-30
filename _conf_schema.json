@@ -1,0 +1,39 @@
+{
+  "ai_translation": {
+    "description": "AI 翻译公告要点",
+    "type": "bool",
+    "default": true,
+    "hint": "使用 AstrBot 文本模型翻译公开公告，可能产生费用。关闭后仍显示重置状态、北京时间、适用范围和来源。"
+  },
+  "translation_provider_id": {
+    "description": "公告翻译模型",
+    "type": "string",
+    "_special": "select_provider",
+    "default": "",
+    "hint": "留空使用 AstrBot 默认文本模型。各会话共用同一份译文。"
+  },
+  "poll_interval_seconds": {
+    "description": "后台轮询间隔（秒）",
+    "type": "int",
+    "default": 120,
+    "hint": "60–86400 秒。NextReset 至少间隔 300 秒。无订阅时暂停，修改后重载生效。"
+  },
+  "delivery_concurrency": {
+    "description": "同时推送的会话数",
+    "type": "int",
+    "default": 4,
+    "hint": "范围 1–16。每个群或私聊内按顺序发送，超时的会话下轮单独重试。"
+  },
+  "request_timeout_seconds": {
+    "description": "单次 HTTP 请求超时（秒）",
+    "type": "int",
+    "default": 20,
+    "hint": "范围 1–120 秒，修改后重载插件生效。"
+  },
+  "proxy": {
+    "description": "HTTP 代理地址",
+    "type": "string",
+    "default": "",
+    "hint": "留空直连；例如 http://mihomo:7890。须能从 AstrBot 容器内访问，修改后重载插件生效。"
+  }
+}
